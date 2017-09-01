@@ -6,4 +6,5 @@ There are several data sources and repos within the LeipzigData project
     * 2013-10-13: Merged all data into RDFData and erased a formerly separate repo **OSMData** for non CC-Zero licensed data.
 * The repo **Tools** with tools developed for different tasks within the project.
 * A [remote data store](http://leipzig-data.de/Data) based on the [Virtuoso Open Source Edition](http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/) and [OntoWiki](http://aksw.org/Projects/OntoWiki.html) that complies to Linked Data standards
+  * 2017-06-30: Due to permanent DOS attacks we switched off the OntoWiki instance. The Sparql endpoint is not affected. 
 * A [Sparql endpoint](http://leipzig-data.de:8890/sparql) to explore the data
